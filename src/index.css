@@ -1,0 +1,175 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #2c3e50; /* azul escuro */
+  margin: 0;
+  padding: 20px;
+  color: #0d1a1e; /* texto claro */
+}
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #34495e; /* container mais escuro */
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+select {
+  padding: 10px;
+  font-size: 16px;
+  margin-bottom: 20px;
+  width: 100%;
+  border-radius: 5px;
+  border: 1px solid #22b525;
+}
+
+.dispositivos {
+  margin-top: 20px;
+}
+
+.dispositivo {
+  background-color: #902828;
+  margin-bottom: 15px;
+  padding: 15px;
+  border-left: 5px solid #902828;
+  border-radius: 5px;
+}
+
+.dispositivo h3 {
+  margin: 0 0 5px 0;
+}
+
+.dispositivo h3 span {
+  font-size: 14px;
+  color: #692c2c;
+}
+
+button {
+  margin-top: 10px;
+  padding: 8px 15px;
+  font-size: 14px;
+  background-color: #007bff;
+  border: none;
+  color: rgb(51, 17, 17);
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+.ligado {
+  color: green;
+}
+
+.desligado {
+  color: red;
+}
+
+.comodos-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.comodo-card {
+  background-color: #c25b5b;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, background-color 0.3s;
+  color: white;
+  text-decoration: none;
+}
+
+.comodo-card:hover {
+  transform: translateY(-3px);
+  background-color: #b13c4e;
+}
+
+.comodo-card.ativo {
+  border: 2px solid #007bff;
+  background-color: #993f4a;
+}
+button {
+  margin-top: 10px;
+  padding: 8px 15px;
+  font-size: 14px;
+  background-color: #007bff;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+.voltar {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  color: #ecf0f1;
+  background-color: #007bff;
+  padding: 8px 12px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  transition: background 0.2s;
+}
+
+.voltar:hover {
+  background-color: #0056b3;
+}
+/* Interruptor liga/desliga */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 60px;
+  height: 34px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: #ccc;
+  transition: 0.4s;
+  border-radius: 34px;
+}
+
+.slider::before {
+  position: absolute;
+  content: "";
+  height: 26px;
+  width: 26px;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  transition: 0.4s;
+  border-radius: 50%;
+}
+
+/* Quando ligado */
+input:checked + .slider {
+  background-color: #4caf50;
+}
+
+input:checked + .slider::before {
+  transform: translateX(26px);
+}
