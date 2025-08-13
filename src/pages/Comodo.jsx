@@ -4,7 +4,7 @@ import { FaArrowLeft } from 'react-icons/fa';
 
 
 function Comodo() {
-  const { comodoKey } = usePar();
+  const { comodoKey } = useParams();
   const [dados, setDados] = useState(null);
 
   useEffect(() => {
